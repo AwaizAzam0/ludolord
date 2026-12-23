@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Lord",
+  "description": "A royal tabletop Ludo game designed for mobile, tablet, and desktop. Play solo against smart AI or pass and play with up to four friends.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
